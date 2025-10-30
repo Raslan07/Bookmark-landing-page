@@ -1,25 +1,28 @@
 /* ---------------- */
 /* Mobile Navigation */
 /* ---------------- */
-const humToggle = document.querySelector("[data-hum-toggle]");
+const hum = document.querySelector("[data-hum]");
 const nav = document.querySelector("[data-nav]");
 const iconOpen = document.querySelector("[data-icon-open]");
 const iconClose = document.querySelector("[data-icon-close]");
 
-humToggle.addEventListener("click", () => {
-  // Toggle the nav-open class on the body
-  document.body.classList.toggle("nav-open");
+hum.addEventListener('click', function() {
+    // Toggle the .active class on the navigation menu
+    nav.classList.toggle("active");
 
-  // Show/hide the correct icon
-  if (document.body.classList.contains("nav-open")) {
-    iconOpen.style.display = "none";
-    iconClose.style.display = "block";
-  } else {
-    iconOpen.style.display = "block";
-    iconClose.style.display = "none";
-  }
+    // Check if the nav is now active to decide which icon to show
+    const isActive = nav.classList.contains("active");
+
+    if (isActive) {
+        // Menu is open: show close icon, hide open icon
+        iconOpen.style.display = 'none';
+        iconClose.style.display = 'block';
+    } else {
+        // Menu is closed: show open icon, hide close icon
+        iconOpen.style.display = 'block';
+        iconClose.style.display = 'none';
+    }
 });
-
 /* ---------------- */
 /* Features Tabs */
 /* ---------------- */
