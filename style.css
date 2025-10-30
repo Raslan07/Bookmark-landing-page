@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+.rubik {
+font-family: "Rubik", sans-serif;
+font-optical-sizing: auto;
+font-weight: 900;
+font-style: normal;
+}
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+    display: block;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+}
+
+[hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+}
+
+*,
+::after,
+::before,
+::backdrop,
+::file-selector-button {
+    margin: 0;
+    padding: 0;
+    font-family: "Rubik", sans-serif;
+}
+
+*,
+::after,
+::before,
+::backdrop,
+::file-selector-button {
+box-sizing: border-box;
+border: 0 solid;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+font-size: inherit;
+font-weight: inherit;
+}
+
+ol,li,
+ul,
+menu {
+list-style: none;
+}
+a{
+    text-decoration: none;
+    color: white;
+    font-weight: 300;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+}
+
+/* Header */
+
+.header{
+    background-color: rgb(255, 255, 255);
+    position: static;
+    right: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 5;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 15px 10px 20px;
+
+}
+
+.navbar.active{
+    position: absolute;
+    padding-inline: 20px;
+    padding-block-start:75px ;
+    background-color: hsla(229, 31%, 21%, 0.914);
+    width: 100%;
+    height: 100vh;
+    right: 0;
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    pointer-events: none;
+    transition: 0.3s;
+}
+.navbar.active .navbar-list:nth-child(1) ,
+.navbar.active .navbar-list:nth-child(2) ,
+.navbar.active .navbar-list:nth-child(3){
+    padding-block: 15px;
+    border-block: 1px solid rgba(255, 255, 255, 0.349);
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.navbar.active .navbar-list:nth-child(4){
+    border: 2px solid white;
+    width: 100%;
+    height: 40px;
+    margin-top: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    font-weight: 700;
+}
+
+.icon-hamburger{
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    background-color: transparent;
+}
+
+/* hero Section */
+
+.hero-section ,  figure{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+figure figcaption{
+    text-align: center;
+    width: 100%;
+    margin-block-start: 24px;
+    font-size: 2.1rem;
+    font-weight: 600;
+    line-height: 1.1;
+    padding-inline: 10px;
+}
+figure p {
+    color: gray;
+    text-align: center;
+    margin-block: 25px;
+    font-size: 1rem;
+    width: 70%;
+    line-height: 1.6;
+}
+.buttons button{
+    margin: 5px;
+    width: 170px;
+    height: 60px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+.buttons{
+    margin-block-end: 100px;
+}
+
+.buttons button:nth-child(1){
+    background-color: rgb(23, 131, 255);
+    color: white;
+}
+.buttons button:nth-child(2){
+    background-color: rgb(232, 232, 232);
+    color: black;
+    box-shadow: 1px 5px 10px rgba(154, 154, 154, 0.637);
+}
+.list{
+    width: 100%;
+    padding-inline: 20px;
+    margin-block-end:40px;
+}
+
+.section-list .features-list {
+    text-align: center;
+    border-block-start:1px solid rgb(205, 205, 205) ;
+    padding: 20px;
+    width: 100%;
+    font-weight: 400;
+}
+.features-list:nth-last-child{
+    border-block-end: 1px solid rgb(205, 205, 205) ;
+}
+
+.extension-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 40px;
+    width: 100%;
+    place-items: center;
+}
+
+.extension{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 340px;
+    height: 400px;
+    border-radius: 12px;
+    box-shadow: 0 0 18px gray;
+    margin-block-end: 80px;
+}
+.extension button{
+    padding-inline: 10px;
+    background-color: rgb(0, 115, 255);
+    color: white;
+    font-weight: 500;
+    width: 240px;
+    height: 50px;
+    margin-block-start:25px ;
+    border-radius: 12px;
+}
